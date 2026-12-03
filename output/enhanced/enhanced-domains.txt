@@ -1,6 +1,6 @@
 # Project: iOS-AntiRevoke-DNS-Rules
 # Author: RzMY
-# Updated: 2026-12-02 18:55:45 UTC
+# Updated: 2026-12-03 22:38:06 UTC
 # Domain Count: 2
 # License: MIT License
 
