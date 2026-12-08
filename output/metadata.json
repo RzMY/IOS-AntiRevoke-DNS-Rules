@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "timestamp": "2026-12-07T04:57:46.467740Z",
+  "timestamp": "2026-12-08T08:53:27.009857Z",
   "apple_source": {
     "url": "https://support.apple.com/zh-cn/101555",
     "candidate_domains": 133
@@ -12,7 +12,7 @@
       "download_url": "https://github.com/dns-khoindvn/oci-auto-vm/releases/download/DNS/khoindvn.mobileconfig",
       "domain_list_url": null,
       "enhanced_domain_list_url": null,
-      "profile_size": 17949,
+      "profile_size": 17946,
       "discovered_endpoints": [
         {
           "source": "khoindvn",
