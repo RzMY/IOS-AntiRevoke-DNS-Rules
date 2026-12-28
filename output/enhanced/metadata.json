@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "timestamp": "2026-12-27T03:12:08.420296Z",
+  "timestamp": "2026-12-28T03:44:32.801907Z",
   "dns_endpoint": {
     "source": "sideloading",
     "url": "https://dns.sideloading.net/ppq/dns-query",
